@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F5F1">
+  <title>Lot Nine — Denim for Every Season</title>
+  <meta name="description" content="Lot Nine makes everyday denim garments and accessories in breathable summer chambray and heavyweight winter selvedge.">
+  <link rel="canonical" href="https://lotnine.example/">
+  <meta property="og:title" content="Lot Nine — Denim for Every Season">
+  <meta property="og:description" content="Denim jeans, jackets, shirts, shorts, skirts, overalls, and accessories graded by fabric weight.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lotnine.example/">
+  <meta property="og:image" content="https://lotnine.example/images/home/hero.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="stylesheet" href="/src/styles/layout.css">
+  <link rel="stylesheet" href="/src/styles/category-menu.css">
+  <link rel="stylesheet" href="/src/styles/shop.css">
+  <link rel="stylesheet" href="/src/styles/home.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Lot Nine",
+      "url": "https://lotnine.example/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://lotnine.example/shop/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="home-hero" aria-label="Lot Nine seasonal denim">
+      <div class="home-hero-media">
+        <picture>
+          <source media="(min-width: 1200px)" type="image/webp" srcset="/images/home/hero-1920.webp">
+          <source media="(min-width: 768px)" type="image/webp" srcset="/images/home/hero-1200.webp">
+          <source type="image/webp" srcset="/images/home/hero-768.webp">
+          <img
+            src="/images/home/hero.jpg"
+            alt="Two models standing in daylight wearing heavyweight raw dark indigo selvedge jeans and mid-wash denim trucker jackets"
+            width="1200"
+            height="720"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </picture>
+      </div>
+      <div class="container home-hero-container">
+        <div class="home-hero-card">
+          <h1 class="home-hero-title reveal-heading">Denim for every season</h1>
+          <p class="home-hero-sub">Cut in breathable 5.5 oz summer chambray and dense 15 oz winter selvedge across seven graded fits.</p>
+          <a class="btn home-hero-cta" href="/shop/" data-home-hero-cta>Shop all denim</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="category-menu-mount" class="cat-menu-section" aria-label="Denim categories"></section>
+
+    <section id="home-new-arrivals-mount" class="home-row-section" aria-labelledby="new-arrivals-heading"></section>
+
+    <section id="home-fade-compare-mount" class="home-compare-section" aria-labelledby="fade-compare-heading"></section>
+
+    <section id="home-best-sellers-mount" class="home-row-section" aria-labelledby="best-sellers-heading"></section>
+
+    <section id="home-reviews-mount" class="home-reviews-section" aria-labelledby="home-reviews-heading"></section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/src/pages/home.js"></script>
+</body>
+</html>

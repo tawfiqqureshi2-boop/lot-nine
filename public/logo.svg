@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Lot Nine</title>
+  <g id="symbol">
+    <path fill="#0F1A2E" d="M184 32H72L32 72V176L72 136V88L88 72H144L184 32Z"/>
+    <path fill="#0F1A2E" d="M72 224H184L224 184V80L184 120V168L168 184H112L72 224Z"/>
+    <polygon fill="#A94E17" points="128,88 168,128 128,168 88,128"/>
+  </g>
+</svg>

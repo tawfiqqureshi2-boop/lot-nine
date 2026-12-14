@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F5F1">
+  <title>Skirts — Lot Nine</title>
+  <meta name="description" content="Column midi, A-line mini, and button-wrap denim skirts for warm days.">
+  <link rel="canonical" href="https://lotnine.example/collections/skirts/">
+  <meta property="og:title" content="Skirts — Lot Nine">
+  <meta property="og:description" content="Column midi, A-line mini, and button-wrap denim skirts for warm days.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lotnine.example/collections/skirts/">
+  <meta property="og:image" content="https://lotnine.example/images/categories/skirts.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="stylesheet" href="/src/styles/layout.css">
+  <link rel="stylesheet" href="/src/styles/category-menu.css">
+  <link rel="stylesheet" href="/src/styles/shop.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Skirts","description":"Column midi, A-line mini, and button-wrap denim skirts for warm days.","url":"https://lotnine.example/collections/skirts/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lotnine.example/"},{"@type":"ListItem","position":2,"name":"Shop","item":"https://lotnine.example/shop/"},{"@type":"ListItem","position":3,"name":"Skirts","item":"https://lotnine.example/collections/skirts/"}]}</script>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main
+    id="main-content"
+    data-catalog-root
+    data-collection-slug="skirts"
+    data-filter-type="category"
+    data-filter-value="Skirts"
+  >
+    <section id="category-menu-mount" class="cat-menu-section" aria-label="Denim categories"></section>
+
+    <section class="catalog-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/shop/">Shop</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Skirts</span>
+        </nav>
+        <div class="catalog-header-row">
+          <div>
+            <h1 class="reveal-heading">Skirts</h1>
+            <p class="catalog-header-sub">Column midi, A-line mini, and button-wrap denim skirts for warm days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="shop-toolbar-section" class="shop-toolbar-bar">
+      <div class="container">
+        <div class="shop-toolbar-row">
+          <div class="toolbar-left-group">
+            <button type="button" class="filter-toggle-btn" id="filter-toggle-btn" aria-expanded="false" aria-controls="filters-sidebar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 6h16M7 12h10M10 18h4"/>
+              </svg>
+              <span id="filter-toggle-label">Filters</span>
+            </button>
+            <span class="result-count" id="shop-result-count" aria-live="polite">3 items</span>
+            <span class="toolbar-vat-note">Incl. VAT</span>
+          </div>
+
+          <div class="toolbar-right-group">
+            <div id="shop-sort-mount"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="active-chips-bar" class="active-chips-bar" hidden aria-label="Active filters"></div>
+
+      <div id="shop-layout" class="shop-layout">
+        <aside id="filters-sidebar" class="filters-sidebar" aria-label="Product filters"></aside>
+
+        <div>
+          <div id="shop-product-grid" class="product-grid"></div>
+          <div id="shop-pagination" class="shop-pagination"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="filter-sheet-backdrop" class="filter-sheet-backdrop" hidden></div>
+  <div id="filter-sheet" class="filter-sheet" role="dialog" aria-modal="true" aria-labelledby="filter-sheet-title" hidden>
+    <div class="drawer-header">
+      <h2 id="filter-sheet-title">Filters</h2>
+      <button type="button" class="drawer-close-btn" id="filter-sheet-close" aria-label="Close filters">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div id="filter-sheet-body" class="filter-sheet-body"></div>
+    <div class="filter-sheet-footer">
+      <button type="button" class="clear-all-link" id="filter-sheet-clear">Clear all</button>
+      <button type="button" class="btn" id="filter-sheet-apply">Apply</button>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/src/pages/shop.js"></script>
+</body>
+</html>

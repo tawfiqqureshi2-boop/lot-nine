@@ -1,0 +1,510 @@
+/* 1. Hero Section (72svh desktop, 62svh mobile — category strip visible cleanly after hero/banners) */
+.home-hero {
+  position: relative;
+  width: 100%;
+  height: 62svh;
+  min-height: 360px;
+  max-height: 560px;
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--ink);
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .home-hero {
+    height: 72svh;
+    min-height: 460px;
+    max-height: 680px;
+    align-items: center;
+  }
+}
+
+.home-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.home-hero-media picture,
+.home-hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 14%;
+}
+
+@media (min-width: 768px) {
+  .home-hero-media img {
+    object-position: center 14%;
+  }
+}
+
+.home-hero-container {
+  position: relative;
+  z-index: 2;
+  padding-block: var(--sp-5);
+}
+
+.home-hero-card {
+  max-width: 520px;
+  padding: var(--sp-5);
+  background-color: rgba(15, 26, 46, 0.86);
+  border: 1px solid rgba(246, 245, 241, 0.22);
+  border-radius: var(--radius-ctl);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+
+.home-hero-title {
+  color: var(--paper);
+}
+
+.home-hero-sub {
+  font-size: var(--fs-body);
+  color: rgba(246, 245, 241, 0.9);
+  line-height: 1.5;
+  max-width: 44ch;
+}
+
+.home-hero-cta {
+  background-color: var(--paper);
+  color: var(--ink);
+  border-color: var(--paper);
+}
+
+.home-hero-cta:hover:not(:disabled) {
+  background-color: var(--chalk);
+  color: var(--ink);
+  border-color: var(--chalk);
+}
+
+/* 2 & 4. Home Product Rows (4 desktop, 3 tablet, 2x2 mobile, zero carousels) */
+.home-row-section {
+  padding: var(--sp-7) 0;
+  background-color: var(--paper);
+}
+
+.home-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-5);
+}
+
+.row-view-all {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 2px;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--indigo);
+  white-space: nowrap;
+}
+
+.product-row-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--sp-4);
+  row-gap: var(--sp-5);
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .product-row-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--sp-5);
+  }
+  .product-row-grid .product-card:nth-child(4) {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-row-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--sp-6);
+  }
+}
+
+/* 5. Before & After Denim Aging Slider */
+.home-compare-section {
+  padding: var(--sp-7) 0;
+  background-color: var(--chalk);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.compare-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-5);
+}
+
+@media (min-width: 900px) {
+  .compare-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.compare-title-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compare-sub {
+  font-size: var(--fs-body);
+  color: var(--muted);
+  max-width: 56ch;
+}
+
+.compare-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.compare-tab-btn {
+  min-height: 44px;
+  padding: 0 var(--sp-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-ctl);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.compare-tab-btn:hover {
+  border-color: var(--ink);
+}
+
+.compare-tab-btn[aria-selected="true"] {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.compare-stage-card {
+  max-width: 1040px;
+  margin-inline: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-ctl);
+  background-color: var(--paper);
+  overflow: hidden;
+}
+
+.compare-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-color: var(--chalk);
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+@media (min-width: 768px) {
+  .compare-stage {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.compare-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 160ms ease;
+}
+
+.compare-stage.is-swapping .compare-layer {
+  opacity: 0.72;
+}
+
+.compare-layer picture,
+.compare-layer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.compare-pill {
+  position: absolute;
+  top: var(--sp-3);
+  z-index: 3;
+  padding: 4px 12px;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-ctl);
+  background-color: var(--paper-scrim);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
+
+.compare-pill-left {
+  left: var(--sp-3);
+}
+
+.compare-pill-right {
+  right: var(--sp-3);
+}
+
+.compare-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: 4;
+  pointer-events: none;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compare-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--paper);
+  border-left: 1px solid rgba(15, 26, 46, 0.35);
+}
+
+.compare-grip {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compare-stage.is-range-focused .compare-grip {
+  outline: 3px solid var(--stitch);
+  outline-offset: 2px;
+}
+
+.compare-range {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 100%;
+  height: 56px;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+
+.compare-caption-bar {
+  padding: var(--sp-4);
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+@media (min-width: 768px) {
+  .compare-caption-bar {
+    flex-direction: row;
+    align-items: center;
+    padding: var(--sp-4) var(--sp-5);
+  }
+}
+
+.compare-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.compare-product-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.compare-note {
+  font-size: var(--fs-small);
+  color: var(--muted);
+  max-width: 64ch;
+}
+
+/* 7. Customer Reviews Section (Summary on left, 6 cards 3/2/1 grid, zero video) */
+.home-reviews-section {
+  padding: var(--sp-7) 0;
+  background-color: var(--chalk);
+  border-top: 1px solid var(--line);
+}
+
+.reviews-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-6);
+}
+
+@media (min-width: 1080px) {
+  .reviews-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: var(--sp-7);
+    align-items: start;
+  }
+}
+
+.reviews-summary-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.reviews-summary-score {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  background-color: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-ctl);
+}
+
+.reviews-avg-num {
+  font-family: var(--font-display);
+  font-size: var(--fs-title);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.reviews-avg-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reviews-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--ink);
+}
+
+.reviews-summary-note {
+  font-size: var(--fs-small);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.reviews-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-4);
+}
+
+@media (min-width: 768px) {
+  .reviews-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .reviews-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.review-home-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-ctl);
+}
+
+.review-home-stars {
+  display: flex;
+  align-items: center;
+  color: var(--ink);
+}
+
+.review-home-headline {
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.review-home-body {
+  font-size: var(--fs-small);
+  color: var(--ink);
+  line-height: 1.55;
+  flex: 1 1 auto;
+}
+
+.review-home-author {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--ink);
+  padding-top: var(--sp-2);
+  border-top: 1px solid var(--line);
+}
+
+.review-verified {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.review-home-product {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--fs-small);
+}
+
+.review-home-product a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--indigo);
+  text-decoration: underline;
+}
+
+.review-home-fit {
+  color: var(--muted);
+}
+
+/* Offset margin when footer service strip immediately follows chalk reviews section */
+#site-footer-mount .footer-service-strip {
+  margin-top: 0;
+}

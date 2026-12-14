@@ -1,0 +1,223 @@
+/* Static Category Menu Row (88px desktop, 72px mobile circles) */
+.cat-menu-section {
+  padding: var(--sp-5) 0;
+  border-bottom: 1px solid var(--line);
+  background-color: var(--paper);
+}
+
+.cat-menu-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  overflow-x: auto;
+  overflow-y: hidden;
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 2px 0;
+  scroll-padding-inline: var(--sp-4);
+}
+
+.cat-menu-row::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-menu-item {
+  flex: 0 0 80px;
+  min-width: 80px;
+}
+
+@media (min-width: 768px) {
+  .cat-menu-item {
+    flex: 0 0 96px;
+    min-width: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cat-menu-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-x: visible;
+    gap: var(--sp-4) 20px;
+  }
+  .cat-menu-item {
+    flex: 0 0 96px;
+    min-width: 96px;
+  }
+  .cat-all-item {
+    display: none;
+  }
+}
+
+.cat-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-decoration: none;
+  text-align: center;
+}
+
+.cat-tile-ring {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  padding: 2px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background-color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 160ms ease, transform 180ms var(--ease-snappy);
+}
+
+@media (min-width: 768px) {
+  .cat-tile-ring {
+    width: 88px;
+    height: 88px;
+  }
+}
+
+@media (hover: hover) {
+  .cat-tile:hover .cat-tile-ring {
+    border-color: var(--indigo);
+    transform: translateY(-2px);
+  }
+}
+
+.cat-tile.is-active .cat-tile-ring,
+.cat-tile[aria-current="page"] .cat-tile-ring {
+  border: 2px solid var(--ink);
+  padding: 3px;
+}
+
+.cat-tile-thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  background-color: var(--chalk);
+}
+
+.cat-tile-thumb picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cat-tile-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-pill);
+}
+
+.cat-all-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  background-color: var(--chalk);
+}
+
+.cat-tile-label {
+  width: 100%;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cat-tile.is-active .cat-tile-label,
+.cat-tile[aria-current="page"] .cat-tile-label {
+  font-weight: 700;
+  color: var(--indigo);
+}
+
+/* Mobile All Categories Sheet */
+.category-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: calc(var(--z-drawer) + 1);
+  max-height: 86dvh;
+  background-color: var(--paper);
+  border-top: 1px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  transform: translateY(100%);
+  transition: transform 220ms var(--ease-out);
+}
+
+.category-sheet.is-open {
+  transform: translateY(0);
+}
+
+.category-sheet[hidden] {
+  display: none;
+}
+
+.category-sheet-grid {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: var(--sp-4);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-4) var(--sp-3);
+}
+
+.cat-sheet-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.cat-sheet-ring {
+  width: 72px;
+  height: 72px;
+  padding: 2px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background-color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat-sheet-card.is-active .cat-sheet-ring {
+  border: 2px solid var(--ink);
+  padding: 3px;
+}
+
+.cat-sheet-label {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.cat-sheet-card.is-active .cat-sheet-label {
+  font-weight: 700;
+  color: var(--indigo);
+}

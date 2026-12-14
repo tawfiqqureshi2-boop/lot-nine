@@ -1,0 +1,61 @@
+:root {
+  /* Exact Flat Light-Paper Color System (60% paper, 30% chalk/ink, 10% accent) */
+  --paper: #F6F5F1;
+  --bg: #F6F5F1;
+  --chalk: #EAE8E1;
+  --surface: #EAE8E1;
+  --surface-2: #DFDDD4;
+  --ink: #0F1A2E;
+  --ink-inverse: #F6F5F1;
+  --indigo: #243B66;
+  --stitch: #A94E17;
+  --muted: rgba(15, 26, 46, 0.68);
+  --ink-muted: rgba(15, 26, 46, 0.68);
+  --success: #2E6B4F;
+  --error: #B3261E;
+  --alert: #D42419;
+  --line: rgba(15, 26, 46, 0.14);
+  --line-strong: rgba(15, 26, 46, 0.28);
+  --backdrop: rgba(15, 26, 46, 0.8);
+  --paper-scrim: rgba(246, 245, 241, 0.94);
+
+  /* Typography: Gimbal Egyptian (Bitter Google Font fallback) + Mulish */
+  --font-display: 'Gimbal Egyptian', 'Bitter', Georgia, serif;
+  --font-sans: 'Mulish', system-ui, -apple-system, sans-serif;
+  --fs-title: clamp(26px, 3vw, 44px);
+  --fs-lead: clamp(18px, 1.4vw, 20px);
+  --fs-body: 16px;
+  --fs-small: 13px;
+
+  /* Exact 8px Spatial Grid */
+  --sp-half: 4px;
+  --sp-1: 8px;
+  --sp-2: 8px;
+  --sp-3: 16px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  /* Radii */
+  --radius-img: 0px;
+  --radius-ctl: 4px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1440px;
+  --header-h-mobile: 56px;
+  --header-h-desktop: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layers */
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-popover: 60;
+  --z-drawer: 80;
+  --z-modal: 100;
+}

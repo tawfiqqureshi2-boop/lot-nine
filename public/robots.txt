@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /checkout/confirmation/
+
+Sitemap: https://lotnine.example/sitemap.xml

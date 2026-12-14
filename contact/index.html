@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F5F1">
+  <title>Contact — Lot Nine</title>
+  <meta name="description" content="Contact Lot Nine support for sizing questions, order status, and return assistance.">
+  <link rel="canonical" href="https://lotnine.example/contact/">
+  <meta property="og:title" content="Contact — Lot Nine">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="stylesheet" href="/src/styles/layout.css">
+  <link rel="stylesheet" href="/src/styles/pages.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main id="main-content" class="container page-shell">
+    <div class="page-header">
+      <h1 class="reveal-heading">Contact us</h1>
+      <p class="page-lead">Questions on waist sizing, fabric weights, or an open order.</p>
+    </div>
+    <div class="two-col-layout">
+      <form id="contact-form" class="checkout-form" novalidate>
+        <div class="field-group">
+          <label class="field-label" for="ct-email">Email</label>
+          <input id="ct-email" name="email" class="input" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="field-group">
+          <span class="field-label">Topic</span>
+          <div id="ct-topic-mount"></div>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ct-msg">Message</label>
+          <textarea id="ct-msg" name="message" class="textarea" required placeholder="Include your height, usual waist, or order number if applicable."></textarea>
+        </div>
+        <button type="submit" class="btn">Send message</button>
+        <p class="label-small" id="contact-status" aria-live="polite"></p>
+      </form>
+      <div id="contact-details-mount"></div>
+    </div>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
