@@ -4,11 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "seed": "\"E:/node.exe\" scripts/seed-products.mjs; \"C:/Python314/python.exe\" scripts/generate-images.py",
-    "generate": "\"E:/node.exe\" scripts/generate-pages.mjs",
-    "predev": "\"E:/node.exe\" scripts/generate-pages.mjs",
+    "seed": "node scripts/seed-products.mjs && python scripts/generate-images.py",
+    "generate": "node scripts/generate-pages.mjs",
+    "predev": "node scripts/generate-pages.mjs",
     "dev": "vite",
-    "prebuild": "\"E:/node.exe\" scripts/generate-pages.mjs",
+    "prebuild": "node scripts/generate-pages.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
